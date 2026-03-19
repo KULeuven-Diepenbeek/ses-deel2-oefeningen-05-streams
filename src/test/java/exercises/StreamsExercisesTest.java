@@ -218,10 +218,8 @@ public class StreamsExercisesTest {
         assertThat(result).containsEntry("first", 3).containsEntry("second", 5);
 
         // TODO: uncomment to test generic parameter bounds
-        /*
         Function<Object, Integer> fn = x -> x.toString().length();
         Map<Object, Integer> result2 = mapAllValues(input, fn);
         assertThat(result2).containsEntry("first", 3).containsEntry("second", 5);
-        */
     }
 }
